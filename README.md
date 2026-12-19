@@ -9,7 +9,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/snake-dark.svg">
+    srcset="https://raw.githubusercontent.com/aayushmankoirala123-hub/aayushmankoirala123-hub/output/snake-dark.svg">
   <img alt="Contribution Snake"
     src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/snake.svg">
 </picture>
